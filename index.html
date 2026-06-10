@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pr-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/index.css">
+    <link rel="stylesheet" href="./assets/css/toast.css">
+    <title>Produtos Loja</title>
+</head>
+
+<body>
+    <div class="carrinhoitem">
+        <button class="carrinho" onclick="mostrarcarrinho()">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge"></span>
+        </button>
+        <div class="painel-carrinho">
+            <div class="lista-carrinho"></div>
+        </div>
+    </div>
+    <main>
+        <section>
+            <div class="carousel-wrapper">
+                <button class="nav left" onclick="prevSlide()">‹</button>
+                <div class="carousel">
+                    <div class="carousel-track" id="track">
+                        <div class="card" data-index="0">
+                            <img src="imgs/celular.webp">
+                        </div>
+
+                        <div class="card" data-index="1">
+                            <img src="imgs/fone.webp">
+                        </div>
+
+                        <div class="card" data-index="2">
+                            <img src="imgs/vr.webp">
+                        </div>
+
+                    </div>
+                </div>
+                <button class="nav right" onclick="nextSlide()">›</button>
+            </div>
+
+            <h3 id="nomeProduto">Celular</h3>
+            <p id="precoProduto">R$ 1000</p>
+        </section>
+
+        <section>
+            <div>
+                <button id="adicionar" class="butao" onclick="adicionarcarrinho()">Adicionar</button>
+                <button id="limparCarrinho" class="butao" onclick="limparcarrinho()">limpar carrinho</button>
+                <p>Quantidade por padrao 1</p>
+                <input id="quantidade" type="number" min="1" value="1" placeholder="Escolher quantidade">
+                <p id="preço-total">Total:</p>
+            </div>
+        </section>
+    </main>
+    <script src="./assets/js/index.js"></script>
+</body>
+
+</html>
